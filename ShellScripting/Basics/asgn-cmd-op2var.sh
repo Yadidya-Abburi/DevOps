@@ -1,4 +1,10 @@
 #!/bin/bash
+#
+# Script Name : asgn-cmd-op2var.sh
+# Author      : Yadidya-Abburi
+# Created     : 2026-02-05:
+# Usage       : Assigning a command's output to a varibale in shell script
+
 
 #Assign a command's output to a variable in shell script
 

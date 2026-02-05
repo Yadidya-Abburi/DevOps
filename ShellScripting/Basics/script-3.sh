@@ -1,5 +1,10 @@
 #!/bin/bash
 
+# Script Name : script-3.sh
+# Author      : Yadidya-Abburi
+# Created     : 2026-02-05
+# Usage       : Quotes and special variables \n \t \v
+
 #strong quote (ignores back slash '\')
 echo 'hi \
 this \

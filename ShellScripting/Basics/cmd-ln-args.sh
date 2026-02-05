@@ -1,6 +1,13 @@
 #!/bin/bash
 
 
+
+# Script Name : cmd-ln-args.sh
+# Author      : Yadidya-Abburi
+# Created     : 2026-02-05
+# Usage       : Command Line Arguments part-1
+
+
 #while writing command line arguments write them after the cmd without any delimeter except space
 #You can access the command line arguments with numbers like{0} for first argument, {1} for second and likewise. Remember {0} is the command you execute so count starts from 1
 #Another important thing in shell scripting is that, dont put spaces in varibale intialisation

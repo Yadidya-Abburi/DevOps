@@ -1,5 +1,10 @@
 #!/bin/bash
 
+# Script Name : script-5.sh
+# Author      : Yadidya-Abburi
+# Created     : 2026-02-05
+# Usage       : Taking Input from users
+
 #Taking input from users
 #read var1   this is used to take input and store in variable var1
 #read -p for printing prompt for input

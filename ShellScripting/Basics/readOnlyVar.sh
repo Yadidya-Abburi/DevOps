@@ -1,5 +1,10 @@
 #!/bin/bash
 
+# Script Name : asgn-cmd-op2var.sh
+# Author      : Yadidya-Abburi
+# Created     : 2026-02-05
+# Usage       : Read Only Variables, Unsetting values from varibles
+
 #creating a read only varible
 #to create that we use readonly name before the variable to avoid modifying it further
 name="Hi"

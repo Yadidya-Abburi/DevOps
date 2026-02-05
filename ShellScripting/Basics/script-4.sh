@@ -1,5 +1,10 @@
 #!/bin/bash
 
+# Script Name : script-4.sh
+# Author      : Yadidya-Abburi
+# Created     : 2026-02-05
+# Usage       : User Defined Variables and System Defined Variables
+
 #User defined variable in shell script
 #there are two types of variable user defined and system defined
 

@@ -1,5 +1,10 @@
 #!/bin/bash
 
+# Script Name : cmd-ln-args1.sh
+# Author      : Yadidya-Abburi
+# Created     : 2026-02-05
+# Usage       : Command Line arguments part-2
+
 echo $1
 echo $2
 echo $3

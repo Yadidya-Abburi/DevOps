@@ -1,4 +1,10 @@
 #/bin/bash/
+
+# Script Name : script-1.sh
+# Author      : Yadidya-Abburi
+# Created     : 2026-02-05
+# Usage       : Simple Script, printing and some useful message styles
+
 echo "HELLO"
 echo "This is the first shell script"
 # 31 is a text color and is used for error message i.e., RED color
